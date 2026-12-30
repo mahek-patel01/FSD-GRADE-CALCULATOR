@@ -1,0 +1,19 @@
+{
+  "name": "gradeflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GradeFlow — a vanilla JavaScript (ES6+) student grade calculator with weighted SGPA, inline validation, a public quote API and localStorage persistence.",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "test": "node --test"
+  },
+  "keywords": [
+    "javascript",
+    "es6",
+    "vanilla-js",
+    "grade-calculator",
+    "localstorage",
+    "fetch-api"
+  ],
+  "license": "MIT"
+}
